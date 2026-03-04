@@ -1,0 +1,106 @@
+.contact-section {
+    width: 100%;
+    max-width: 60rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 3rem 1rem;
+  }
+  
+  .form-group-container {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-label {
+    margin-bottom: 0.5rem;
+    color: var(--color-gray-10) !important;
+  }
+  
+  .form-input,
+  .form-textarea {
+    background-color: var(--color-gray-10) !important;
+    padding: 1rem !important;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    height: 2.5rem;
+    width: 100%;
+    border-radius: 0.375rem;
+    font-size: 1.8rem;
+    line-height: 1.15rem;
+    outline: none;
+  }
+  
+  .form-input::placeholder,
+  .form-textarea:focus-visible {
+    color: #6b7280;
+  }
+  
+  .form-input:focus-visible,
+  .form-textarea:focus-visible {
+    outline: 2px solid hsla(12, 75%, 55%, 1);
+    outline-offset: 2px;
+  }
+  
+  .form-textarea {
+    min-height: 120px;
+  }
+  
+  .form-submit {
+    width: 100%;
+    margin-top: 1.2rem;
+    background-color: #d8d8d8;
+    color: #b8440e;
+    padding: 13px 5px;
+    border-radius: 0.375rem;
+  }
+  
+  .senden {
+    line-height: normal;
+  }
+
+  /* --------------------------------------------------------------------
+ * ## FAQ
+ * -------------------------------------------------------------------- */
+  
+  .faq-section {
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+  
+    border-radius: 5px;
+  }
+  
+  .faq-item {
+    margin-bottom: 10px;
+  }
+  
+  .faq-title {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    background-color: var(--color-3);
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .faq-title:hover {
+    background-color: hsla(12, 75%, 55%, 1);;
+  }
+  
+  .faq-content {
+    display: none;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    border-left: 3px solid hsla(12, 75%, 55%, 1);;
+    margin-top: 5px;
+    border-radius: 5px;
+  }
+
